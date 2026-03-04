@@ -1,0 +1,49 @@
+<!-- <div id="box">
+    <h1> Hello world </h1>
+</div> -->
+
+<!-- <script>
+    var d=document.createElement("div");
+
+    d.innerHTML="Bye"
+    console.log(d);
+</script> -->
+
+
+
+// append function
+
+<div>
+    <h1> Hello world </h1>
+</div>
+
+<script>
+    var d=document.querySelector("div");
+    d.append("bye world");
+    d.append("gurl");
+</script>
+
+
+// prepend function
+<div>
+    <h1> Hello world </h1>  
+</div>
+
+
+<script>
+    var d=document.querySelector("div");
+    d.prepend("bye world");
+</script>
+
+// insertAdjacentHTML
+<div>
+    <h1> Hello world </h1>  
+</div>
+
+
+<script>
+    var d=document.querySelector("div");
+    var h1=document.createElement("h1");
+    h1.textContent="bye world";
+    d.insertAdjacentElement("afterbegin",h1);
+</script>
